@@ -2,7 +2,7 @@
 
 My personal portfolio website, built with **React** and **Django**. It has a private admin dashboard (**Portfolio Studio**) to update content without touching the code.
 
-**Live site:** https://YOUR-APP.onrender.com
+**Live site:** https://vinod-prajapati.onrender.com/
 
 ## Features
 
