@@ -1,0 +1,6 @@
+{% extends "admin/base.html" %}
+{% load static %}
+{% block title %}{{ title }} | Portfolio Studio{% endblock %}
+{% block extrastyle %}{{ block.super }}<link rel="stylesheet" href="{% static 'portfolio_api/studio.css' %}">{% endblock %}
+{% block branding %}<a class="studio-brand" href="{% url 'admin:index' %}"><span class="studio-logo">&lt;/&gt;</span> Portfolio <strong>Studio</strong></a>{% endblock %}
+{% block nav-global %}{% endblock %}

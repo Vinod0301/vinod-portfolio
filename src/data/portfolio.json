@@ -1,0 +1,272 @@
+{
+  "profile": {
+    "name": "Vinod Prajapati",
+    "first_name": "Vinod",
+    "last_name": "Prajapati",
+    "role": "Software Developer",
+    "intro": "I'm an aspiring Software Developer passionate about transforming real-world problems into practical software solutions. I enjoy developing web applications, exploring new technologies, and writing clean, efficient, and maintainable code.",
+    "location": "India",
+    "available": true,
+    "email": "vinodvin7725@gmail.com",
+    "github_url": "https://github.com/vinod0301",
+    "linkedin_url": "https://www.linkedin.com/in/vinod-prajapati846/",
+    "leetcode_url": "https://leetcode.com/u/Vinod846/",
+    "about": [
+      "I'm a passionate and motivated Software Developer with a strong interest in full-stack web development, software engineering, and problem-solving.",
+      "My journey into technology started with curiosity about how websites and applications work. That curiosity has grown into a passion for building functional, intuitive, and meaningful software applications.",
+      "I focus on learning through hands-on projects that solve everyday problems, including food delivery platforms, personal finance management systems, and productivity applications.",
+      "As an entry-level developer, I bring adaptability, curiosity, dedication, and a willingness to learn. My goal is to contribute to impactful software products while continuously improving my technical and professional skills."
+    ],
+    "contact_summary": "I'm currently open to entry-level software development opportunities, internships, and meaningful collaborations.",
+    "hero_goal": "Currently seeking an entry-level software development opportunity where I can contribute, collaborate, and grow as a developer.",
+    "availability": [
+      "Open to Work",
+      "Full-Time Opportunities",
+      "Internships"
+    ],
+    "objective": "To begin my career as a Software Developer in a growth-oriented organization where I can apply my programming knowledge, problem-solving abilities, and software development skills while learning from experienced professionals and contributing to innovative technology solutions.",
+    "roles": [
+      "Junior Software Developer",
+      "Associate Software Engineer",
+      "Full-Stack Developer",
+      "Frontend Developer",
+      "Backend Developer",
+      "Web Developer",
+      "Software Engineer Trainee",
+      "Software Development Intern"
+    ],
+    "contact_invitation": "Whether you have a job opportunity, a project idea, or simply want to connect, I'd love to hear from you.",
+    "highlights": [
+      {
+        "title": "Build",
+        "text": "React.js · HTML · CSS"
+      },
+      {
+        "title": "Engineer",
+        "text": "Python · Django · REST APIs"
+      },
+      {
+        "title": "Design data",
+        "text": "SQL · MySQL · PostgreSQL"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "slug": "tiffin",
+      "title": "TiffinConnect",
+      "subtitle": "Online Tiffin & Homemade Food Delivery Platform",
+      "description": "A full-stack food delivery application designed to connect students, working professionals, and individuals with local homemade food and tiffin service providers.",
+      "bullets": [
+        "User registration and secure login",
+        "Browse available tiffin services",
+        "Daily and weekly meal menus",
+        "Monthly subscription plans",
+        "Shopping cart and checkout",
+        "Order history and status tracking",
+        "Vegetarian and non-vegetarian filters",
+        "Customer ratings and reviews",
+        "Admin dashboard for managing meals and orders",
+        "Responsive mobile-friendly interface"
+      ],
+      "stack": [
+        "Python",
+        "Django REST Framework",
+        "React.js",
+        "MySQL",
+        "JWT",
+        "Docker"
+      ],
+      "github_url": "https://github.com/Vinod0301/tiffin-food-delivery",
+      "demo_url": "https://tiffin-portfolio.onrender.com/",
+      "visual": "food",
+      "stats": [
+        {
+          "value": "Discover",
+          "label": "Meal providers"
+        },
+        {
+          "value": "Subscribe",
+          "label": "Meal plans"
+        }
+      ],
+      "diagram": [
+        "Browse",
+        "Cart",
+        "Orders"
+      ],
+      "problem": "Finding affordable, hygienic, and reliable homemade meals can be challenging for students and professionals living away from home.",
+      "solution": "A centralized platform where users can discover tiffin providers, explore meal plans, subscribe to daily meals, and manage their orders through a simple digital experience.",
+      "learning_outcomes": "Full-stack architecture, database relationships, authentication, REST API integration, subscription management, and responsive UI development.",
+      "case_study": []
+    },
+    {
+      "slug": "pennywise",
+      "title": "ExpenseFlow",
+      "subtitle": "Personal Expense Tracker & Finance Dashboard",
+      "description": "A personal finance management application that helps users track daily expenses, monitor income, manage budgets, and understand spending habits through interactive dashboards.",
+      "bullets": [
+        "Add, edit, and delete transactions",
+        "Income and expense management",
+        "Category-wise expense tracking",
+        "Monthly budget management",
+        "Interactive charts and analytics",
+        "Total balance calculation",
+        "Transaction search and filters",
+        "Monthly financial reports",
+        "CSV data export",
+        "Dark and light mode",
+        "Secure user authentication"
+      ],
+      "stack": [
+        "Python",
+        "Django REST Framework",
+        "React.js",
+        "PostgreSQL",
+        "JWT",
+        "Recharts"
+      ],
+      "github_url": "https://github.com/Vinod0301/pennywise-expense-tracker",
+      "demo_url": "https://pennywise-expense-tracker-sable.vercel.app/",
+      "visual": "finance",
+      "stats": [],
+      "diagram": [
+        "Transactions",
+        "Budgets",
+        "Analytics",
+        "Reports"
+      ],
+      "problem": "Managing personal finances manually can be time-consuming, and users often struggle to understand where their money is being spent.",
+      "solution": "A simple and intuitive financial dashboard that organizes transactions, categorizes expenses, and visualizes spending patterns.",
+      "learning_outcomes": "Data visualization, financial calculations, state management, CRUD operations, database queries, and dashboard development.",
+      "case_study": [
+        {
+          "title": "Challenge",
+          "text": "Make everyday transaction tracking less time-consuming and help users understand spending at a glance."
+        },
+        {
+          "title": "Approach",
+          "text": "Organize income and expenses into categories, support CRUD operations and monthly budgets, and bring totals, trends, filters and reports together in one dashboard."
+        },
+        {
+          "title": "Technical implementation",
+          "text": "React.js and Recharts provide the interactive dashboard; Django REST Framework and JWT support authenticated API interactions; PostgreSQL stores transaction data."
+        },
+        {
+          "title": "What I learned",
+          "text": "Designing finance-focused UI, modeling relationships, maintaining application state, creating charts, performing calculations and implementing database queries."
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "title": "Programming Languages",
+      "icon": "</>",
+      "items": [
+        "Python",
+        "JavaScript",
+        "SQL"
+      ]
+    },
+    {
+      "title": "Frontend Development",
+      "icon": "⚛",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "React.js",
+        "Recharts"
+      ]
+    },
+    {
+      "title": "Backend Development",
+      "icon": "{ }",
+      "items": [
+        "Django",
+        "Django REST Framework",
+        "REST APIs"
+      ]
+    },
+    {
+      "title": "Databases",
+      "icon": "▤",
+      "items": [
+        "MySQL",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "title": "Developer Tools",
+      "icon": "⌘",
+      "items": [
+        "Git",
+        "GitHub",
+        "Visual Studio Code",
+        "PyCharm"
+      ]
+    },
+    {
+      "title": "Computer Science Fundamentals",
+      "icon": "◇",
+      "items": [
+        "Data Structures and Algorithms",
+        "Object-Oriented Programming",
+        "Database Management Systems",
+        "Exception Handling"
+      ]
+    },
+    {
+      "title": "DevOps & Deployment",
+      "icon": "$_",
+      "items": [
+        "Linux",
+        "Docker"
+      ]
+    },
+    {
+      "title": "Testing",
+      "icon": "✓",
+      "items": [
+        "Pytest"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "years": "2022 – 2026",
+      "degree": "B.Tech (Bachelor of Technology) — Electronics Engineering",
+      "institution": "Rajkiya Engineering College, Sonbhadra",
+      "detail": "CGPA: 6.9"
+    },
+    {
+      "years": "2019 – 2020",
+      "degree": "Intermediate",
+      "institution": "Mahatma Inter College, Sethwal, Azamgarh",
+      "detail": ""
+    }
+  ],
+  "site": {
+    "brand": "Vinod",
+    "brand_suffix": ".dev",
+    "seo_description": "Vinod Prajapati — entry-level software developer specializing in Python, Django, React.js and SQL.",
+    "greeting": "Hello, World! 👋",
+    "about_title": "Turning Ideas Into Digital Solutions",
+    "about_accent": "Curiosity meets code.",
+    "skills_title": "My Technical Toolkit",
+    "skills_description": "Technologies, programming languages, and development tools I use to turn ideas into working applications.",
+    "projects_title": "From Ideas to Real-World Applications",
+    "projects_description": "A collection of projects demonstrating my technical knowledge, creativity, and ability to solve practical problems through software development.",
+    "education_title": "Academic Background",
+    "career_title": "Building a career in software",
+    "contact_title": "Let's Build Something Together",
+    "footer_tagline": "Software Developer | Problem Solver | Continuous Learner",
+    "footer_description": "Passionate about building software that makes everyday life simpler.",
+    "show_about": true,
+    "show_skills": true,
+    "show_projects": true,
+    "show_education": true,
+    "show_career": true,
+    "show_contact": true
+  }
+}

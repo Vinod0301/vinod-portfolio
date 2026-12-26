@@ -1,0 +1,28 @@
+{% extends "admin/index.html" %}
+{% load i18n %}
+{% block content %}
+<div class="studio-dashboard">
+  <section class="studio-hero">
+    <div>
+      <span class="studio-kicker">CONTENT MANAGEMENT</span>
+      <h2>Welcome, {{ user.get_username }}.</h2>
+      <p>Keep your portfolio up to date. Changes saved here appear on your public website when it loads.</p>
+    </div>
+    <a href="{{ site_url }}" target="_blank" rel="noopener" class="studio-button">View website ↗</a>
+  </section>
+  <div class="studio-section-title"><h2>Manage content</h2></div>
+  <div class="studio-grid">
+    {% for card in dashboard_cards %}
+    <article class="studio-card">
+      <div class="studio-card-top"><span class="studio-card-icon">{{ card.icon }}</span>{% if card.count != None %}<span class="studio-count">{{ card.count }} entries</span>{% endif %}</div>
+      <h3>{{ card.title }}</h3><p>{{ card.description }}</p>
+      <div class="studio-card-actions">{% if card.url %}<a class="studio-edit" href="{{ card.url }}">Manage →</a>{% endif %}{% if card.add_url %}<a href="{{ card.add_url }}">+ Add</a>{% endif %}</div>
+    </article>
+    {% endfor %}
+  </div>
+  {% if user.is_superuser %}
+  <section class="studio-account"><div><h3>Access & security</h3><p>Manage administrator accounts and permissions.</p></div><a href="{% url 'admin:auth_user_changelist' %}">Users</a><a href="{% url 'admin:auth_group_changelist' %}">Groups</a><a href="{% url 'admin:password_change' %}">Change password</a></section>
+  {% endif %}
+</div>
+{% endblock %}
+{% block sidebar %}{% endblock %}
